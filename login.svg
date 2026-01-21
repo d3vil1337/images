@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="400">
   <rect width="100%" height="100%" fill="#f2f2f2"/>
   <text x="50" y="100" font-size="30">Session Expired</text>
-  <a href="https://attacker-site.com/login">
+  <a href="https://evil.com">
     <rect x="50" y="150" width="200" height="50" fill="#007bff"/>
     <text x="80" y="185" fill="white">Login Again</text>
   </a>
